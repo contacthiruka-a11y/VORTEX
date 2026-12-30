@@ -1,0 +1,63 @@
+{
+  "settings": {
+    "storeName": "VORTEX",
+    "whatsapp": "97769039568",
+    "shipping": 450,
+    "freeShippingOver": 5000,
+    "whatsappEnabled": true
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Sculpt Form Sneakers",
+      "category": "Footwear",
+      "price": 12900,
+      "oldPrice": 15900,
+      "stock": 8,
+      "description": "Everyday comfort with a bold silhouette.",
+      "image": "",
+      "images": [],
+      "tag": "FEATURED",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Orbit Wireless Headphones",
+      "category": "Electronics",
+      "price": 8900,
+      "oldPrice": 0,
+      "stock": 12,
+      "description": "Immersive sound, made for your everyday.",
+      "image": "",
+      "images": [],
+      "tag": "NEW",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Studio Carry Bag",
+      "category": "Accessories",
+      "price": 5900,
+      "oldPrice": 0,
+      "stock": 15,
+      "description": "A versatile carry essential.",
+      "image": "",
+      "images": [],
+      "tag": "",
+      "active": true
+    }
+  ],
+  "orders": [],
+  "reviews": [],
+  "promos": [
+    {
+      "code": "VORTEX10",
+      "type": "percent",
+      "value": 10,
+      "min": 3000,
+      "active": true
+    }
+  ],
+  "messages": [],
+  "customers": []
+}
